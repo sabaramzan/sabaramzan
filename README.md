@@ -1,16 +1,51 @@
-## Hi there 👋
 
-<!--
-**sabaramzan/sabaramzan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Hi 👋 I'm Saba Ramzan
 
-Here are some ideas to get you started:
+ Python Django Developer | Backend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a passionate and motivated Python Django developer.
+I enjoy building backend systems, REST APIs, and learning
+modern web technologies step by step.
+
+---
+
+ 🔧 Skills
+
+- Python
+- Django
+- Django REST Framework
+- MySQL
+- Git & GitHub
+- Postman
+- HTML & CSS (Basic)
+
+---
+
+ 📂 Projects
+
+🍔 Food Website
+- HTML-based food delivery website
+- Clean UI and basic frontend structure
+
+🛒 Ecommerce API
+- Backend REST API using Django
+- Authentication and product handling
+
+---
+
+ 🌱 Currently Learning
+- Advanced Django
+- REST API best practices
+- Backend optimization
+
+---
+
+ 📫 Contact
+
+- GitHub: https://github.com/sabaramzan
+- Email: sabaramzan246@gmail.com
+- LinkedIn: https://www.linkedin.com/in/saba-ramzan-b8016a277/
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
